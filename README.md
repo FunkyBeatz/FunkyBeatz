@@ -1,13 +1,12 @@
 <div align="center">
 
-# WEBFRENS
+<a href="https://webfrens.com">
+  <img src="./webfrens-github-banner-2560x640.png" alt="Webfrens - Privacy-First Security & Developer Tooling by FunkyBeatz" width="100%" />
+</a>
 
-**Privacy-first security & developer tooling, built by FunkyBeatz.**
+<br />
 
-[![Webfrens](https://img.shields.io/badge/Webfrens-6D28D9?style=for-the-badge)](https://webfrens.com)
-[![Convurx](https://img.shields.io/badge/Convurx-111827?style=for-the-badge)](https://convurx.com)
-[![X](https://img.shields.io/badge/FunkyxBeatz-111827?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FunkyxBeatz)
-![EU Built](https://img.shields.io/badge/EU_Built-111827?style=for-the-badge)
+**[webfrens.com](https://webfrens.com)** &nbsp;·&nbsp; **[convurx.com](https://convurx.com)** &nbsp;·&nbsp; **[@FunkyxBeatz](https://x.com/FunkyxBeatz)** &nbsp;·&nbsp; **Built in the EU**
 
 </div>
 
@@ -17,7 +16,7 @@
 
 | Product | Focus | Status | Access |
 | :--- | :--- | :--- | :--- |
-| **RepoRex** | Free, no-login codebase security, secret detection, and telemetry auditing | ![Soon](https://img.shields.io/badge/Launching_Soon-6D28D9?style=flat-square) | *Coming soon* |
+| **RepoRex** | Free, no-login codebase security, secret detection, and telemetry auditing | `Launching Soon` | *Coming soon* |
 | **Convurx** | Fast, private file conversion across web, desktop, browser, and mobile | ![Live](https://img.shields.io/badge/Live-10B981?style=flat-square) | [convurx.com](https://convurx.com) |
 | **Webfrens** | Independent software studio and central hub for all tools | ![Live](https://img.shields.io/badge/Live-10B981?style=flat-square) | [webfrens.com](https://webfrens.com) |
 
