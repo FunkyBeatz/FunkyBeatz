@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hey, I'm FunkyBeatz
 
-<!--
-**FunkyBeatz/FunkyBeatz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent maker building fast, privacy-first tools for developers and the web.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm Building
+
+| Project | What it does | Link |
+| :--- | :--- | :--- |
+| **RepoRex** | Free, no-login codebase security and privacy/telemetry scanner | *Launching soon* |
+| **Convurx** | Private file conversion built for speed and zero clutter | [convurx.com](https://convurx.com) |
+| **Webfrens** | Central hub and home for all my independent tools | [webfrens.com](https://webfrens.com) |
+
+### Principles
+
+- **Privacy first:** no unnecessary accounts, tracking, or data collection
+- **Zero bloat:** fast, focused tools that do one job really well
+- **Built in the open:** shipping practical software for real workflows
+
+### Find Me
+
+[Webfrens](https://webfrens.com) · [Convurx](https://convurx.com) · [X (@FunkyxBeatz)](https://x.com/FunkyxBeatz)
+
+---
+
+<sub>Made by [Webfrens](https://webfrens.com)</sub>
