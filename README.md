@@ -4,10 +4,10 @@
 
 **Privacy-first security & developer tooling, built by FunkyBeatz.**
 
-[![Webfrens](https://img.shields.io/badge/WEBFRENS.COM-6D28D9?style=for-the-badge&logoColor=white)](https://webfrens.com)
-[![Convurx](https://img.shields.io/badge/CONVURX.COM-111827?style=for-the-badge&logoColor=A78BFA)](https://convurx.com)
-[![X](https://img.shields.io/badge/@FunkyxBeatz-111827?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FunkyxBeatz)
-![EU Built](https://img.shields.io/badge/BUILT_IN_THE_EU-111827?style=for-the-badge&logoColor=A78BFA)
+[![Webfrens](https://img.shields.io/badge/Webfrens-6D28D9?style=for-the-badge)](https://webfrens.com)
+[![Convurx](https://img.shields.io/badge/Convurx-111827?style=for-the-badge)](https://convurx.com)
+[![X](https://img.shields.io/badge/FunkyxBeatz-111827?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FunkyxBeatz)
+![EU Built](https://img.shields.io/badge/EU_Built-111827?style=for-the-badge)
 
 </div>
 
@@ -17,9 +17,9 @@
 
 | Product | Focus | Status | Access |
 | :--- | :--- | :--- | :--- |
-| **RepoRex** | Free, no-login codebase security, secret detection, and telemetry auditing | ![Launching Soon](https://img.shields.io/badge/Launching_Soon-6D28D9?style=flat-square) | *Coming soon* |
+| **RepoRex** | Free, no-login codebase security, secret detection, and telemetry auditing | ![Soon](https://img.shields.io/badge/Launching_Soon-6D28D9?style=flat-square) | *Coming soon* |
 | **Convurx** | Fast, private file conversion across web, desktop, browser, and mobile | ![Live](https://img.shields.io/badge/Live-10B981?style=flat-square) | [convurx.com](https://convurx.com) |
-| **Webfrens** | Independent software studio and central hub for all tools | ![Studio](https://img.shields.io/badge/Studio_Hub-1F2937?style=flat-square) | [webfrens.com](https://webfrens.com) |
+| **Webfrens** | Independent software studio and central hub for all tools | ![Live](https://img.shields.io/badge/Live-10B981?style=flat-square) | [webfrens.com](https://webfrens.com) |
 
 ### Engineering Standards
 
